@@ -6,8 +6,7 @@ Cucumber permet de transformer les scénarios d'une histoire en tests java autom
 
 Chaque étape d'un scénario est implémentée comme une méthode Java, appelée step. Le lien entre la description textuelle de l'étape et le code Java de la step est réalisé via des annotations.
 
-![Un exemple de Test Cucumber](uploads/images/Cucumber.png "Hello World")
-
+![Cucumber](https://user-images.githubusercontent.com/54886154/161067832-beab2f44-b117-4f17-a915-baec14f6cbdb.png)
 <div align="center">
  Un exemple de Test Cucumber
 </div>
