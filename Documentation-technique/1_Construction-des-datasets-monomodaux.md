@@ -5,8 +5,7 @@ Lors d'une enquête auprès des ménages, les données sont collectées selon un
 Chaque mode de collecte s'appuie sur un DDI qui contient toutes les métadonnées de l'enquête pour ce mode.
 
 La première phase du batch consiste donc en une récupération et une mise en forme des données collectées, selon le schéma suivant :
-
-![Unimodal_Traitement](uploads/images/Unimodal_Traitement.png)
+<img align="right" width="260" src="https://user-images.githubusercontent.com/54886154/161062429-6d3b0e2c-c5d3-4466-904e-686d266d0011.png">
 
 ## 0 - Fichier de paramétrage
 
@@ -20,7 +19,7 @@ On crée un Dataset Java, qui contiendra un mode, une liste des variables, et la
 
 ### 1.1.2 - Récupération des variables
 
-<img align="right" width="230" src="uploads/images/Variables_récupérées.png">
+<img align="right" width="230" src="https://user-images.githubusercontent.com/54886154/161062524-29e27c23-052e-4d9d-bdd7-a14dd04c7077.png">
 
 Grâce à un [script XSLT](https://gitlab.insee.fr/sic/service-agregation-echange-de-donnees/kraftwerk/-/blob/master/src/main/resources/xslt/structured-variables.xsl), on récupère la liste des variables avec les informations sur :
 
