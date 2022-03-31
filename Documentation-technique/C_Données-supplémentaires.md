@@ -1,6 +1,6 @@
 ## Contexte
 
-<img align="right" width="320" src="uploads/images/Paradonnées.png">
+<img align="right" width="320" src="https://user-images.githubusercontent.com/54886154/161067762-26eabc72-aeb7-442e-a104-6aade31ed987.png">
 
 En supplément des données collectées propres à une enquête, Kraftwerk récupère également des données supplémentaires sur les interrogations, comme les paradonnées, les données de suivi...
 
