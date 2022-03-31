@@ -1,8 +1,7 @@
 # Contexte
 
 La première phase du batch est terminée, le batch compte désormais dans ses bindings VTL les différents datasets de chaque mode de collecte, avec leurs données collectées. L'objectif de cette seconde phase va désormais être de réconcilier ces données monomodes en un dataset unique, multimode, et d'exporter ce dataset en plusieurs tables regroupant les informations d'un même niveau de groupe. Pour une enquête classique auprès des ménages, cela se traduit notamment par une table "ménages", contenant les informations propres au ménage même, et une table "individus", contenant les données collectées individuelles sur les habitants du ménage.
-
-<img align="right" width="400" src="uploads/images/Aggregation.png">
+<img align="right" width="400" src="https://user-images.githubusercontent.com/54886154/161060444-ddc08e0a-eef5-4402-a557-9eb85e25bffa.png">
 
 Deux grandes phases vont alors se succéder :
 
