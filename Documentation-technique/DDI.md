@@ -121,7 +121,7 @@ Les QCU sont liées à des listes de codes. La valeur in fine est en `STRING`.
 Une liste de codes est associée à une variable QCU via un identifiant :
 
 - ID d'une liste de codes dans une variable :
-  - `g:ResourcePackage > l:VariableScheme > l:VariableRepresentation > l:VariableRepresentation > r:CodeRepresentation > r:CodeListReference > r:ID`
+  - `g:ResourcePackage > l:VariableScheme > l:Variable > l:VariableRepresentation > r:CodeRepresentation > r:CodeListReference > r:ID`
 - ID d'une liste de codes dans la définition de la liste de codes :
   - `g:ResourcePackage > l:CodeListScheme > l:CodeList > r:ID`
 
