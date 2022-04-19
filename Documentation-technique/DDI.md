@@ -180,6 +180,7 @@ Spécifications de l'output "`variables.xml`" (pseudo-code xml) :
 
 - `Name` : nom de la variable.
 - `Format` : type de la variable, valeurs possibles : `STRING`, `NUMBER`, `INTEGER`, `BOOLEAN`, `DATE`, `UNKNOWN`
+- `Size` : longueur de la variable, valeurs possibles : entières ou décimales (par exemple, écrite `4.1` dans le cas d'une variable à 4 chiffres avant la virgule et 1 après.)
 
 ### Variables QCM
 
