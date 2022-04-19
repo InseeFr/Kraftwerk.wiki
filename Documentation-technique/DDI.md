@@ -13,7 +13,7 @@ Variables "unitaires" :
 
 - Nom
 - Type
-- Longueur (non utilisée dans le batch, mais utile dans l'écriture des scripts d'import)
+- Longueur
 
 Types :
 
