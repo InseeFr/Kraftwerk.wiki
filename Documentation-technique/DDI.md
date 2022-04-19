@@ -13,6 +13,7 @@ Variables "unitaires" :
 
 - Nom
 - Type
+- Longueur (non utilisée dans le batch, mais utile dans l'écriture des scripts d'import)
 
 Types :
 
@@ -22,7 +23,7 @@ Types :
 - `BOOLEAN`
 - `DATE`
 
-Pour l'instant, pas besoin de métadonnées plus précises sur les types, exemples : valeurs min ou max pour une numérique, taille maximale d'une string, format de date -> il est standardisé.
+Pour l'instant, pas besoin de métadonnées plus précises sur les types, exemples : valeurs min ou max pour une numérique, format de date -> il est standardisé.
 
 Variables QCM :
 
@@ -71,6 +72,8 @@ Un groupe peut contenir des sous groupes. Le lien entre les groupes se fait via 
 - Nom d'une variable :
   - `g:ResourcePackage > l:VariableScheme > l:Variable > l:VariableName > r:String`
 - Type d'une variable :
+  - `g:ResourcePackage > l:VariableScheme > l:Variable > l:VariableRepresentation > ...`
+- Longueur d'une variable :
   - `g:ResourcePackage > l:VariableScheme > l:Variable > l:VariableRepresentation > ...`
 
 | Type | DDI | Remarque |
@@ -144,14 +147,17 @@ Spécifications de l'output "`variables.xml`" (pseudo-code xml) :
         <Variable> *
             <Name>
             <Format>
+            <Size>
         <Variable> *
             <Name>
             <Format>
+            <Size>
             <MCQ>
     	    <Label>
         <Variable> *
             <Name>
             <Format>
+            <Size>
             <Values>
                 <Value label=> *
 
