@@ -30,11 +30,11 @@ On teste la bonne applications des spécifications VTL sur un dataset présent d
 
 ## Export d'un dataset Java et import en dataset VTL
 
-On teste l'export et l'import des datasets grâce à ce [test](https://gitlab.insee.fr/sic/service-agregation-echange-de-donnees/kraftwerk/-/blob/master/src/test/resources/features/do_we_export_datasets.feature). L'export et l'import sont testés en même temps, puisque le but ici est de confirmer qu'on convertit bien un dataset JSON en un dataset VTL. Le test fonctionnel Kraftwerk permet de vérifier qu'un dataset est bien récupéré et enregistré sans erreurs dans les bindings (ce qui garantit la structure des données) ainsi qu'une partie de leur contenu.
+On teste l'export et l'import des datasets grâce à ce [test](https://github.com/InseeFr/Kraftwerk/blob/main/kraftwerk-core/src/test/resources/features/do_we_export_datasets.feature). L'export et l'import sont testés en même temps, puisque le but ici est de confirmer qu'on convertit bien un dataset JSON en un dataset VTL. Le test fonctionnel Kraftwerk permet de vérifier qu'un dataset est bien récupéré et enregistré sans erreurs dans les bindings (ce qui garantit la structure des données) ainsi qu'une partie de leur contenu.
 
 ## Agrégation des datasets monomodaux
 
-On teste l'agrégation des datasets grâce à ce [test](https://gitlab.insee.fr/sic/service-agregation-echange-de-donnees/kraftwerk/-/blob/master/src/test/resources/features/do_we_aggregate.feature). L'agrégation se basant sur un script généré automatiquement en VTL, on teste le résultat final (nombre de variables du DDI, nombre d'observations, tests sur une variable particulière, ...).
+On teste l'agrégation des datasets grâce à ce [test](https://github.com/InseeFr/Kraftwerk/blob/main/kraftwerk-core/src/test/resources/features/do_we_aggregate.feature). L'agrégation se basant sur un script généré automatiquement en VTL, on teste le résultat final (nombre de variables du DDI, nombre d'observations, tests sur une variable particulière, ...).
 
 Actuellement, on ne teste pas la bonne application d'un script VTL pendant l'agrégation.
 
@@ -43,3 +43,6 @@ Actuellement, on ne teste pas la bonne application d'un script VTL pendant l'agr
 On teste la chaîne complète grâce à ce [test](https://gitlab.insee.fr/sic/service-agregation-echange-de-donnees/kraftwerk/-/blob/master/src/test/resources/features/main.feature).
 
 L'avantage des Tests Cucumber est le fait de pouvoir ajouter autant d'étapes que nécessaires, pour lancer, à terme, la chaîne complète du batch sur des données de tests. Chaque brique étant contrôlée séparément dans d'autres tests, l'intérêt est alors de vérifier la succession des briques. On pourra alors vérifier que le résultat correspond à ce qu'on attend, sans contrôler les étapes intermédiaires.
+
+## Incrémentation des données
+Une fois la chaîne complète testée, on teste également le bon fonctionnement du batch sur plusieurs jours d'enquête à la suite, les données du jour X s'incrémentant aux données en sortie déjà existantes pour les jours 1 à X-1. On teste cela grâce à ce [test](https://gitlab.insee.fr/sic/service-agregation-echange-de-donnees/kraftwerk/-/blob/master/src/test/resources/features/do_we_increment.feature).
