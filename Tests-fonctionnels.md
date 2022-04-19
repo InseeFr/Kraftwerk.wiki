@@ -25,8 +25,8 @@ On teste la récupération des variables grâce à ce [test](https://gitlab.inse
 
 On teste la bonne applications des spécifications VTL sur un dataset présent dans les bindings grâce à deux tests :
 
-- le [premier test](https://gitlab.insee.fr/sic/service-agregation-echange-de-donnees/kraftwerk/-/blob/master/src/test/resources/features/do_we_apply_vtl_instruction.feature) permet de vérifier d'une simple instruction sera bien appliquée au dataset.
-- le [second test](https://gitlab.insee.fr/sic/service-agregation-echange-de-donnees/kraftwerk/-/blob/master/src/test/resources/features/do_we_apply_vtl_script.feature) permet de vérifier qu'on peut appliquer plusieurs instructions et qu'un script complet sera bien appliqué au dataset.
+- le [premier test](https://github.com/InseeFr/Kraftwerk/blob/main/kraftwerk-core/src/test/resources/features/do_we_apply_vtl_instruction.feature) permet de vérifier d'une simple instruction sera bien appliquée au dataset.
+- le [second test](https://github.com/InseeFr/Kraftwerk/blob/main/kraftwerk-core/src/test/resources/features/do_we_apply_vtl_script.feature) permet de vérifier qu'on peut appliquer plusieurs instructions et qu'un script complet sera bien appliqué au dataset.
 
 ## Export d'un dataset Java et import en dataset VTL
 
