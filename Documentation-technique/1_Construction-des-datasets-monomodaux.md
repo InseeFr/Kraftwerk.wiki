@@ -27,6 +27,7 @@ Grâce à un [script XSLT](https://gitlab.insee.fr/sic/service-agregation-echang
 - Leur format (numérique, chaîne de caractères, date,...)
 - Leur taille
 - Le groupe de variables auxquelles elles appartiennent.
+- Le nom de la question qui y est rattaché
 
 On renseigne alors dans le dataset Java les variables collectées.
 
