@@ -18,7 +18,7 @@ Pour récupérer les fichiers de données et de métadonnées nécessaires, le c
 On crée un Dataset Java, qui contiendra un mode, une liste des variables, et la liste des données collectées qui correspondent. Pour cette étape, seul le mode de collecte est renseigné.
 
 ### 1.1.2 - Récupération des variables
-<img align="right" width="230" src="https://user-images.githubusercontent.com/54886154/165976624-afecdb7f-0896-473c-823b-ff09d3ba4c26.png">
+<img align="right" width="230" src="https://user-images.githubusercontent.com/54886154/165976712-a176e5ef-e2b2-4af2-9e04-1981645ed6d0.png)
 
 Grâce à un [script XSLT](https://gitlab.insee.fr/sic/service-agregation-echange-de-donnees/kraftwerk/-/blob/master/src/main/resources/xslt/structured-variables.xsl), on récupère la liste des variables avec les informations sur :
 
