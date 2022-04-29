@@ -28,6 +28,8 @@ Grâce à un [script XSLT](https://gitlab.insee.fr/sic/service-agregation-echang
 - Leur taille
 - Le groupe de variables auxquelles elles appartiennent.
 - Le nom de la question qui y est rattaché
+- Les différentes valeurs de réponses, pour des questions à choix uniques ou multiples
+- Le nom de la variable principale, dans le cas d'une question à choix multiple (avec plusieurs sous-variables booléennes de réponses)
 
 On renseigne alors dans le dataset Java les variables collectées.
 
