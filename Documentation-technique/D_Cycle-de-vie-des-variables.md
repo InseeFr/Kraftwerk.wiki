@@ -1,8 +1,7 @@
 Cette page d'annexe permet de documenter les différents changements de libellés des variables au cours du processus du batch.
 
 ## 1 - Vue globale
-
-![Chaine_Variables_Transverse](uploads/images/Chaine_Variables_Transverse.png)
+![Chaine_Variables_Transverse](https://user-images.githubusercontent.com/54886154/167438559-83ccdb74-162e-4ed2-9082-4171438c34b3.png)
 
 ## Étapes du processus
 
