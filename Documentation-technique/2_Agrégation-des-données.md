@@ -42,7 +42,7 @@ Les valeurs sont les suivantes :
 - Variable date : as.Date
 
 
-_Note : R a son propre format standard de variables booléennes. Dans Kraftwerk, les valeurs sont conservées à 0 et 1 pour **false** et **true** respectivement,dans les csv d'entrée la valeur de ces variables est de 0 et 1 également mais lors de l'import R les valeurs reviennent à un format **false** et **true**._
+_Note : R a son propre format standard de variables booléennes. Dans Kraftwerk, les valeurs sont conservées à 0 et 1, dans les csv d'entrée la valeur de ces variables est de 0 et 1 également, mais lors de l'import R les valeurs reviennent à un format **false** et **true** respectivement._
 
 
 ### 2.3.2 - Script SAS 
