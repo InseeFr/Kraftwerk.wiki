@@ -51,10 +51,11 @@ Le script SAS est un fichier nommé _import.sas_.
 La première partie du script spécifie le chemin du dossier où l'utilisateur dépose les exports.
 
 La seconde partie est une procédure d'import de chaque fichier contenant : 
--Une succession d'instructions INFORMAT de SAS (pour indiquer le typage des colonnes affichées dans SAS)
--Une succession d'instructions FORMAT de SAS (pour indiquer le typage des colonnes lors de calculs). Cette étape est la même que la première étape au niveau des formats de variables, avec uniquement le libellé "FORMAT" au lieu de "INFORMAT".
--Une succession d'instructions pour indiquer à SAS si la variable est caractère ou numérique (essentielle pour SAS pour récupérer les données en entrée.)
+- Une succession d'instructions INFORMAT de SAS (pour indiquer le typage des colonnes affichées dans SAS)
+- Une succession d'instructions FORMAT de SAS (pour indiquer le typage des colonnes lors de calculs). Cette étape est la même que la première étape au niveau des formats de variables, avec uniquement le libellé "FORMAT" au lieu de "INFORMAT".
+- Une succession d'instructions pour indiquer à SAS si la variable est caractère ou numérique (essentielle pour SAS pour récupérer les données en entrée.)
+
 Concernant la longueur des variables, le format des variables est globalement le même que celui des métadonnées du DDI, à l'exception : 
--Des variables numériques, qui sont d'au moins de longueur 3, et qui n'ont pas de spécification des valeurs décimales. Pour une variable de longueur 4.2 dans le DDI, on aura ainsi une instruction SAS avec une longueur de 6 (longueur de la partie entière et longueur de la partie décimale).
--Des variables booléennes, qui sont considérées comme des variables caractères de longueur 1 dans SAS, avec pour valeurs standardisées 0 ou 1. Dans le DDI le format n'est pas explicitement déclaré.
--Les variables créées par des spécifications VTL ont un format standard, caractère de longueur 255.
+- Des variables numériques, qui sont d'au moins de longueur 3, et qui n'ont pas de spécification des valeurs décimales. Pour une variable de longueur 4.2 dans le DDI, on aura ainsi une instruction SAS avec une longueur de 6 (longueur de la partie entière et longueur de la partie décimale).
+- Des variables booléennes, qui sont considérées comme des variables caractères de longueur 1 dans SAS, avec pour valeurs standardisées 0 ou 1. Dans le DDI le format n'est pas explicitement déclaré.
+- Les variables créées par des spécifications VTL ont un format standard, caractère de longueur 255.
