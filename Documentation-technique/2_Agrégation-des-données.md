@@ -35,11 +35,11 @@ La première partie du script décrit un data.table::fread classique avec un enc
 
 La seconde partie est une liste d'intructions spécifiant le format de chaque colonne (R n'a pas besoin d'informations sur la taille d'une variable)
 Les valeurs sont les suivantes : 
-- Variable texte : RACINE$varChar<- as.character(RACINE$varChar). Les variables créées par des spécifications VTL sont des variables texte par défaut.
-- Variable numérique décimale : RACINE$varNum<- as.numeric(RACINE$varNum)
-- Variable numérique entière: RACINE$varInt<- as.integer(RACINE$varInt)
-- Variable booléenne : RACINE$varBool<- as.logical(RACINE$varBool)
-- Variable date : RACINE$varDate<- as.Date(RACINE$varDate)
+- Variable texte : as.character. Les variables créées par des spécifications VTL sont des variables texte par défaut.
+- Variable numérique décimale : as.numeric
+- Variable numérique entière: as.integer
+- Variable booléenne : as.logical
+- Variable date : as.Date
 
 
 _Note : R a son propre format standard de variables booléennes. Dans Kraftwerk, les valeurs sont conservées à 0 et 1 pour **false** et **true** respectivement,dans les csv d'entrée la valeur de ces variables est de 0 et 1 également mais lors de l'import R les valeurs reviennent à un format **false** et **true**._
