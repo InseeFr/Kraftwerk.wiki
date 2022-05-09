@@ -14,6 +14,7 @@ Variables "unitaires" :
 - Nom
 - Type
 - Longueur
+- Nom de la variable principale (identique au nom de la variable)
 
 Types :
 
@@ -31,6 +32,7 @@ Variables QCM :
 - Noms des modalités de la QCM
 - Types des modalité standardisé = booléen
 - Libellés des modalités
+- Nom de la variable principale (différent du nom de la variable principale pour les QCM)
 
 Variables QCU :
 
@@ -38,6 +40,7 @@ Variables QCU :
 - Type standardisé = string
 - Valeurs prises
 - Libellés des modalités associés aux valeurs
+- Nom de la variable principale
 
 On veut pouvoir reconnaître les QCM et les QCU.
 
@@ -94,6 +97,8 @@ Un groupe peut contenir des sous groupes. Le lien entre les groupes se fait via 
   - `g:ResourcePackage > d:QuestionScheme > d:QuestionGrid > r:OutParameter > r:ParameterName > r:String`
 - Libellé d'une modalité modalités (\*) :
   - `g:ResourcePackage > l:VariableScheme > l:Variable > r:Label > r:Content`
+- Nom de la variable principale :
+  - `d:QuestionScheme > d:QuestionItem > r:OutParameter > r:ParameterName > r:String`
 
 On peut utiliser le nom de la variable pour faire le lien entre `l:Variable` et `r:ParameterName`.
 
