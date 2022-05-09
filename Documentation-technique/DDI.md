@@ -14,7 +14,6 @@ Variables "unitaires" :
 - Nom
 - Type
 - Longueur
-- Nom de la variable principale (identique au nom de la variable)
 
 Types :
 
@@ -40,7 +39,6 @@ Variables QCU :
 - Type standardisé = string
 - Valeurs prises
 - Libellés des modalités associés aux valeurs
-- Nom de la variable principale
 
 On veut pouvoir reconnaître les QCM et les QCU.
 
