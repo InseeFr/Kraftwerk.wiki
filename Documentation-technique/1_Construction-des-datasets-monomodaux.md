@@ -1,15 +1,15 @@
 # Contexte
 
-Lors d'une enquête auprès des ménages, les données sont collectées selon un ou plusieurs modes : en face à face avec un enquêteur (CAPI), par Internet (CAWI), par Téléphone (CATI), par Questionnaire Papier (PAPI) notamment. On obtient ainsi des données collectées avec des formats propres au mode de collecte.
+Lors d'une enquête, les données sont collectées selon un ou plusieurs modes : en face à face avec un enquêteur (CAPI), par Internet (CAWI), par Téléphone (CATI), par Questionnaire Papier (PAPI) notamment. On obtient ainsi des données collectées avec des formats propres au mode de collecte.
 
 Chaque mode de collecte s'appuie sur un DDI qui contient toutes les métadonnées de l'enquête pour ce mode.
 
-La première phase du batch consiste donc en une récupération et une mise en forme des données collectées, selon le schéma suivant :
+La première phase consiste donc en une récupération et une mise en forme des données collectées, selon le schéma suivant :
 <img align="right" width="260" src="https://user-images.githubusercontent.com/54886154/161062429-6d3b0e2c-c5d3-4466-904e-686d266d0011.png">
 
 ## 0 - Fichier de paramétrage
 
-Pour récupérer les fichiers de données et de métadonnées nécessaires, le concepteur devra renseigner un fichier de paramétrage, donc la structure est disponible [ici](https://gitlab.insee.fr/sic/service-agregation-echange-de-donnees/kraftwerk/-/wikis/Documentation-utilisateur/Fichier-de-param%C3%A8trage).
+Pour récupérer les fichiers de données et de métadonnées nécessaires, le concepteur devra renseigner un fichier de paramétrage, donc la structure est disponible [ici](https://gitlab.insee.fr/sic/traitements-post-collecte/kraftwerk/-/wikis/Documentation-utilisateur/Fichier-de-configuration).
 
 ## 1 - Récupération des données collectées
 
