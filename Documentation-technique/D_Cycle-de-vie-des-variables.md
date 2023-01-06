@@ -1,4 +1,4 @@
-Cette page d'annexe permet de documenter les différents changements de libellés des variables au cours du processus du batch.
+Cette page d'annexe permet de documenter les différents changements de libellés des variables au cours du processus.
 
 ## 1 - Vue globale
 ![Chaine_Variables_Transverse](https://user-images.githubusercontent.com/54886154/167438559-83ccdb74-162e-4ed2-9082-4171438c34b3.png)
@@ -14,6 +14,8 @@ Durant cette étape, on récupère les noms des variables existantes dans le DDI
 Toutes les variables présentes dans les données collectées, incluant les variables explicitement nommées dans le DDI, les modalités des questions à choix multiples du mode Papier, ainsi que les paradonnées et les données de suivi (non présentes dans le DDI).
 
 Les identifiants sont récupérés, mais au format brut propre à chaque mode, et dans une variable à part.
+
+Les variables créées par ENO sont également récupérées. Il s'agit de "COMMENT_QE","COMMENT_UE","HEURE_REMPL","MIN_REMPL".
 
 ### 2.3 - Conversion en Objet VTL
 
