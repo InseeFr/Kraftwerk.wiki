@@ -20,7 +20,7 @@ On crée un Dataset Java, qui contiendra un mode, une liste des variables, et la
 ### 1.1.2 - Récupération des variables
 <img align="right" width="450" src="https://user-images.githubusercontent.com/54886154/165976979-bee5f7bb-073a-4d43-a54a-08125a9edcd2.png">
 
-Grâce à un [script XSLT](https://gitlab.insee.fr/sic/service-agregation-echange-de-donnees/kraftwerk/-/blob/master/src/main/resources/xslt/structured-variables.xsl), on récupère la liste des variables avec les informations sur :
+Grâce à un [script XSLT](https://github.com/InseeFr/Kraftwerk/tree/main/kraftwerk-core/src/main/resources/xslt/structured-variables.xsl), on récupère la liste des variables avec les informations sur :
 
 - Leur nom
 - Leur format (numérique, chaîne de caractères, date,...)
