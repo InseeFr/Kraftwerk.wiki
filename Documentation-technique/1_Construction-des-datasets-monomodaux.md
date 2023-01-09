@@ -63,7 +63,7 @@ Il est alors enregistré dans les *bindings VTL*, un espace de stockage d'objets
 
 Une fois le dataset VTL enregistré, le concepteur peut choisir d'appliquer des spécifications VTL sur ce mode, afin d'apporter des modifications, de corriger des valeurs aberrantes, de créer des variables calculées,...
 
-Pour ce faire, il lui faudra noter dans le [fichier de paramétrage](https://gitlab.insee.fr/sic/service-agregation-echange-de-donnees/kraftwerk/-/wikis/Documentation-utilisateur/Fichier-de-param%C3%A8trage), dans le champ _"custom_mode_specifications"_ d'un mode particulier le chemin vers un script VTL de spécifications.
+Pour ce faire, il lui faudra noter dans le [fichier de paramétrage](https://gitlab.insee.fr/sic/traitements-post-collecte/kraftwerk/-/wikis/Documentation-utilisateur/Fichier-de-configuration), dans le champ _"custom_mode_specifications"_ d'un mode particulier le chemin vers un script VTL de spécifications.
 
 Ce script, un fichier texte avec l'extension _.vtl_, doit être écrit dans le langage VTL et va être lancé sur le dataset portant le nom du mode, comme indiqué dans la partie 2.1. Pour un dataset Coleman, on pourra avoir cet [exemple de script](https://gitlab.insee.fr/sic/service-agregation-echange-de-donnees/kraftwerk/-/blob/documentation/src/test/resources/documentation/script-coleman.vtl).
 
