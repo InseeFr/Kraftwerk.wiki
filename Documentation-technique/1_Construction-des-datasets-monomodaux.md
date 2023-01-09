@@ -52,12 +52,12 @@ Le but de cette étape est de mettre les données en mémoire sous forme de _VTL
 
 Kraftwerk utilise pour celà la librairie VTL [Trevas](https://github.com/InseeFr/Trevas).
 
-Une fois le fichier exporté, on va utiliser l'engine VTL, qui nous permet de traiter des datasets VTL dans Java, pour l'importer. On obtient ainsi un dataset VTL qui obéit à la structure normalisée SDMX, c'est-à-dire :
+Une fois le fichier exporté, on va utiliser l'engine VTL, qui nous permet de traiter des datasets VTL dans Java, pour l'importer. On obtient ainsi un *dataset VTL* qui obéit à la structure normalisée SDMX, c'est-à-dire :
 
-- Une Datastructure correspondant à la liste des variables.
-- Une liste de DataPoints correspondant à la liste des données collectées.
+- Une **Datastructure** correspondant à la liste des variables.
+- Une liste de **DataPoints** correspondant à la liste des données collectées.
 
-Il est alors enregistré dans les bindings VTL, un espace de stockage d'objets VTL dans Java, sous la nom du mode. Par exemple, un dataset venant de Coleman sera enregistré dans les bindings sous le nom "COLEMAN" (pour Lunatic, ce sera "Lunatic", pour le Papier "PAPIER"...). Ce nom sera à utiliser si le concepteur veut apporter des spécifications à ce dataset.
+Il est alors enregistré dans les *bindings VTL*, un espace de stockage d'objets VTL dans Java, sous le nom du mode. Par exemple, un dataset venant de Coleman sera enregistré dans les bindings sous le nom "COLEMAN" (pour Lunatic, ce sera "Lunatic", pour le Papier "PAPIER"...). Ce nom sera à utiliser si le concepteur veut apporter des spécifications à ce dataset.
 
 ### 1.2.2 - Application des spécifications du concepteur pour un mode
 
