@@ -1,6 +1,6 @@
 # Contexte
 
-La première phase du batch est terminée, le batch compte désormais dans ses bindings VTL les différents datasets de chaque mode de collecte, avec leurs données collectées. L'objectif de cette seconde phase va désormais être de réconcilier ces données monomodes en un dataset unique, multimode, et d'exporter ce dataset en plusieurs tables regroupant les informations d'un même niveau de groupe. Pour une enquête classique auprès des ménages, cela se traduit notamment par une table "ménages", contenant les informations propres au ménage même, et une table "individus", contenant les données collectées individuelles sur les habitants du ménage.
+La phase monomode est terminée. Les datasets de chaque mode de collecte, avec leurs données collectées sont disponibles. L'objectif de cette seconde phase va désormais être de réconcilier ces données monomodes en un dataset unique, multimode, et d'exporter ce dataset en plusieurs tables regroupant les informations d'un même niveau de groupe. Pour une enquête classique auprès des ménages, cela se traduit notamment par une table "ménages", contenant les informations propres au ménage même, et une table "individus", contenant les données collectées individuelles sur les habitants du ménage.
 <img align="right" width="400" src="https://user-images.githubusercontent.com/54886154/161060444-ddc08e0a-eef5-4402-a557-9eb85e25bffa.png">
 
 Deux grandes phases vont alors se succéder :
@@ -13,7 +13,7 @@ Deux grandes phases vont alors se succéder :
 
 ## 2.1 - Agrégation des données monomodes
 
-On a donc les données monomodes regroupées au sein des _bindings VTL_, un espace de stockage des objets VTL dans Java. L'agrégation même se déroule par défaut en VTL, grâce à des instructions générées automatiquement dans un script d'agrégation. Dans la version V1 de Kraftwerk, ce script garde les identifiants, partie obligatoire des datasets, ainsi que les variables communes aux différents modes. À terme, ce script sera implémenté pour garder les toutes les données du DDI de référence multimode, ce qui n'existe pas aujourd'hui (les enquêtes multimodes ayant un DDI par mode).
+Les données monomodes regroupées au sein des _bindings VTL_ dans un espace de stockage des objets VTL dans Java. L'agrégation se déroule en VTL, grâce à des instructions générées automatiquement dans un script d'agrégation. Dans la version V1 de Kraftwerk, ce script garde les identifiants, partie obligatoire des datasets, ainsi que les variables communes aux différents modes. À terme, ce script sera implémenté pour garder toutes les données du DDI de référence multimode, ce qui n'existe pas aujourd'hui (les enquêtes multimodes ayant un DDI par mode).
 
 Si le concepteur souhaite appliquer certains spécifications pendant l'agrégation, il en a l'opportunité, afin de créer des variables calculées multimodes, de retirer d'éventuels doublons ou de préciser comment les traiter... Pour ce faire, il lui faudra noter dans le [fichier de paramétrage](https://gitlab.insee.fr/sic/service-agregation-echange-de-donnees/kraftwerk/-/wikis/Documentation-utilisateur/Fichier-de-param%C3%A8trage), dans le champ _"pre_aggregation_specifications"_ le chemin vers le script VTL en question.
 
