@@ -73,4 +73,4 @@ Une fois les spécifications apportées, le Dataset de ce mode de collecte est c
 
 ## Suite
 
-Une fois la construction des datasets monomodaux terminée, on peut passer à la [phase suivante](hhttps://github.com/InseeFr/Kraftwerk/wiki/2_Agr%C3%A9gation-des-donn%C3%A9es).
+Une fois la construction des datasets monomodaux terminée, on peut passer à la [phase suivante](https://github.com/InseeFr/Kraftwerk/wiki/2_Agr%C3%A9gation-des-donn%C3%A9es).
