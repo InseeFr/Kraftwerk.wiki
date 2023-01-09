@@ -13,17 +13,9 @@ Chaque étape d'un scénario est implémentée comme une méthode Java, appelée
 
 Chaque "brique" de l'application peut donc être testée grâce à un scénario d'utilisation, via Cucumber.
 
-## Récupération des DDI
-
-On teste la récupération des DDIs grâce à ce [test](https://gitlab.insee.fr/sic/service-agregation-echange-de-donnees/kraftwerk/-/blob/master/src/test/resources/features/do_we_get_ddis.feature).
-
-## Récupération des variables
-
-On teste la récupération des variables grâce à ce [test](https://gitlab.insee.fr/sic/service-agregation-echange-de-donnees/kraftwerk/-/blob/master/src/test/resources/features/do_we_get_variables.feature).
-
 ## Application des spécifications VTL
 
-On teste la bonne applications des spécifications VTL sur un dataset présent dans les bindings grâce à deux tests :
+On teste la bonne application des spécifications VTL sur un dataset présent dans les bindings grâce à deux tests :
 
 - le [premier test](https://github.com/InseeFr/Kraftwerk/blob/main/kraftwerk-core/src/test/resources/features/do_we_apply_vtl_instruction.feature) permet de vérifier d'une simple instruction sera bien appliquée au dataset.
 - le [second test](https://github.com/InseeFr/Kraftwerk/blob/main/kraftwerk-core/src/test/resources/features/do_we_apply_vtl_script.feature) permet de vérifier qu'on peut appliquer plusieurs instructions et qu'un script complet sera bien appliqué au dataset.
@@ -38,11 +30,8 @@ On teste l'agrégation des datasets grâce à ce [test](https://github.com/Insee
 
 Actuellement, on ne teste pas la bonne application d'un script VTL pendant l'agrégation.
 
-## Chaîne complète
+## Autres tests
 
-On teste la chaîne complète grâce à ce [test](https://gitlab.insee.fr/sic/service-agregation-echange-de-donnees/kraftwerk/-/blob/master/src/test/resources/features/main.feature).
+D'autres tests sont décrits en interne (voir projet Gitlab)
 
-L'avantage des Tests Cucumber est le fait de pouvoir ajouter autant d'étapes que nécessaires, pour lancer, à terme, la chaîne complète du batch sur des données de tests. Chaque brique étant contrôlée séparément dans d'autres tests, l'intérêt est alors de vérifier la succession des briques. On pourra alors vérifier que le résultat correspond à ce qu'on attend, sans contrôler les étapes intermédiaires.
 
-## Incrémentation des données
-Une fois la chaîne complète testée, on teste également le bon fonctionnement du batch sur plusieurs jours d'enquête à la suite, les données du jour X s'incrémentant aux données en sortie déjà existantes pour les jours 1 à X-1. On teste cela grâce à ce [test](https://gitlab.insee.fr/sic/service-agregation-echange-de-donnees/kraftwerk/-/blob/master/src/test/resources/features/do_we_increment.feature).
