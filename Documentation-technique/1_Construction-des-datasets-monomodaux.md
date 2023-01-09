@@ -65,12 +65,12 @@ Une fois le dataset VTL enregistré, le concepteur peut choisir d'appliquer des 
 
 Pour ce faire, il lui faudra noter dans le [fichier de paramétrage](https://gitlab.insee.fr/sic/traitements-post-collecte/kraftwerk/-/wikis/Documentation-utilisateur/Fichier-de-configuration), dans le champ _"custom_mode_specifications"_ d'un mode particulier le chemin vers un script VTL de spécifications.
 
-Ce script, un fichier texte avec l'extension _.vtl_, doit être écrit dans le langage VTL et va être lancé sur le dataset portant le nom du mode, comme indiqué dans la partie 2.1. Pour un dataset Coleman, on pourra avoir cet [exemple de script](https://gitlab.insee.fr/sic/service-agregation-echange-de-donnees/kraftwerk/-/blob/documentation/src/test/resources/documentation/script-coleman.vtl).
+Ce script, un fichier texte avec l'extension _.vtl_, doit être écrit dans le langage VTL et va être lancé sur le dataset portant le nom du mode, comme indiqué dans la partie 2.1.
 
-La documentation sur le langage VTL est disponible plus en détail [ici](https://gitlab.insee.fr/sic/service-agregation-echange-de-donnees/kraftwerk/-/wikis/Le-langage-VTL). Des exemples de scripts VTL sont disponibles [ici](https://gitlab.insee.fr/sic/service-agregation-echange-de-donnees/kraftwerk/-/wikis/Scripts-VTL).
+La documentation sur le langage VTL est disponible plus en détail [ici](https://gitlab.insee.fr/sic/traitements-post-collecte/kraftwerk/-/wikis/Documentation-Utilisateurs/Utilisation-du-VTL).
 
-Une fois les spécifications apportées, le Dataset de ce mode de collecte est considéré comme traité, et le batch passe alors à un autre mode, si d'autres modes sont spécifiés par le concepteur dans le fichier de paramétrage.
+Une fois les spécifications apportées, le Dataset de ce mode de collecte est considéré comme traité, et le traitement passe alors à un autre mode, si d'autres modes sont spécifiés par le concepteur dans le fichier de paramétrage.
 
 ## Suite
 
-Une fois la construction des datasets monomodaux terminée, on peut passer à la [phase suivante](https://gitlab.insee.fr/sic/service-agregation-echange-de-donnees/kraftwerk/-/wikis/Documentation-technique/2_Agr%C3%A9gation-des-donn%C3%A9es).
+Une fois la construction des datasets monomodaux terminée, on peut passer à la [phase suivante](hhttps://github.com/InseeFr/Kraftwerk/wiki/2_Agr%C3%A9gation-des-donn%C3%A9es).
