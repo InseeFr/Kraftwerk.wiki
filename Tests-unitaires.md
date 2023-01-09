@@ -1,7 +1,5 @@
 # Briques fonctionnelles & couverture de test
 
-Briques fonctionnelles par package. Les fonctionnalités sont décrites au niveau de la classe, pour plus de détails, voir la documentation des modules.
-
 Couverture de tests unitaires via Junit 5.
 
 **Checklist :**
