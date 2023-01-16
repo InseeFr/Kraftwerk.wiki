@@ -1,12 +1,7 @@
 
-On considère deux types de tests :
-
-- Tests unitaires, avec Junit 5.
-- Tests fonctionnels, avec le framework Cucumber.
-
 - [Organisation des données de tests dans le code](#organisation-des-donn-es-de-tests-dans-le-code)
-  * [Tests unitaires](#tests-unitaires)
-  * [Tests fonctionnels](#tests-fonctionnels)
+  * [Tests unitaires, avec Junit 5](#tests-unitaires)
+  * [Tests fonctionnels, avec le framework Cucumber](#tests-fonctionnels)
 - [Tests Fonctionnels avec Cucumber](#tests-fonctionnels-avec-cucumber)
   * [Application des spécifications VTL](#application-des-sp-cifications-vtl)
   * [Export d'un dataset Java et import en dataset VTL](#export-d-un-dataset-java-et-import-en-dataset-vtl)
