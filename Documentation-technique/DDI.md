@@ -3,6 +3,20 @@
 
 > 1 DDI = 1 mode de collecte = 1 fichier de données
 
+## Table des matières
+
+- [Informations qu'on veut récupérer du DDI](#informations-qu-on-veut-r-cup-rer-du-ddi)
+- [Comment sont décrites ces informations dans le DDI](#comment-sont-d-crites-ces-informations-dans-le-ddi)
+  * [Groupes](#groupes)
+  * [Variables](#variables)
+  * [Informations supplémentaires pour les QCM](#informations-suppl-mentaires-pour-les-qcm)
+  * [Informations supplémentaires pour les QCU](#informations-suppl-mentaires-pour-les-qcu)
+- [Implémentation de la récupération des métadonnées](#impl-mentation-de-la-r-cup-ration-des-m-tadonn-es)
+  * [Groupes](#groupes-1)
+  * [Variables "unitaires"](#variables--unitaires-)
+  * [Variables QCM](#variables-qcm)
+  * [Variables QCU](#variables-qcu)
+
 ## Informations qu'on veut récupérer du DDI
 
 Groupes de variables :
