@@ -1,4 +1,17 @@
-# Contexte
+- [Contexte](#contexte)
+- [0 - Fichier de paramétrage](#0---fichier-de-param-trage)
+- [1 - Récupération des données collectées](#1---r-cup-ration-des-donn-es-collect-es)
+  * [1.1 - Lecture des données](#11---lecture-des-donn-es)
+    + [1.1.1 - Création et initialisation du Dataset](#111---cr-ation-et-initialisation-du-dataset)
+    + [1.1.2 - Récupération des variables](#112---r-cup-ration-des-variables)
+    + [1.1.3 - Récupération des données](#113---r-cup-ration-des-donn-es)
+  * [1.2 - Connexions VTL](#12---connexions-vtl)
+    + [1.2.1 - Transformation en dataset VTL](#121---transformation-en-dataset-vtl)
+    + [1.2.2 - Application des spécifications du concepteur pour un mode](#122---application-des-sp-cifications-du-concepteur-pour-un-mode)
+- [2 - Suite](#2---suite)
+
+
+## Contexte
 
 Lors d'une enquête, les données sont collectées selon un ou plusieurs modes : en face à face avec un enquêteur (CAPI), par Internet (CAWI), par Téléphone (CATI), par Questionnaire Papier (PAPI) notamment. On obtient ainsi des données collectées avec des formats propres au mode de collecte.
 
@@ -13,11 +26,12 @@ Pour récupérer les fichiers de données et de métadonnées nécessaires, le c
 
 ## 1 - Récupération des données collectées
 
-### 1.1.1 - Création et initialisation du Dataset
+### 1.1 - Lecture des données
+#### 1.1.1 - Création et initialisation du Dataset
 
 On crée un Dataset Java, qui contiendra un mode, une liste des variables, et la liste des données collectées qui correspondent. Pour cette étape, seul le mode de collecte est renseigné.
 
-### 1.1.2 - Récupération des variables
+#### 1.1.2 - Récupération des variables
 <img align="right" width="450" src="https://user-images.githubusercontent.com/54886154/165976979-bee5f7bb-073a-4d43-a54a-08125a9edcd2.png">
 
 Grâce à un [script XSLT](https://github.com/InseeFr/Kraftwerk/tree/main/kraftwerk-core/src/main/resources/xslt/structured-variables.xsl), on récupère la liste des variables avec les informations sur :
@@ -32,7 +46,7 @@ Grâce à un [script XSLT](https://github.com/InseeFr/Kraftwerk/tree/main/kraftw
 
 On renseigne alors dans le dataset Java les variables collectées.
 
-### 1.1.3 - Récupération des données
+#### 1.1.3 - Récupération des données
 
 Une fois les variables connues, on va récupérer les données collectées et compléter le dataset.
 
@@ -44,7 +58,7 @@ Dans le cas de données collectées par Lunatic/Queen, le fichier d'entrée cont
 
 ### 1.2 - Connexions VTL
 
-### 1.2.1 - Transformation en dataset VTL
+#### 1.2.1 - Transformation en dataset VTL
 
 Après avoir récupéré les données, on va maintenant les mettre en forme et les normaliser dans un format standard [SDMX](https://ec.europa.eu/eurostat/fr/web/sdmx-infospace/welcome). Pour cela, on va exporter le Dataset Java dans un fichier temporaire. Le batch va réécrire les données dans un fichier JSON, sous une forme telle que les données vont pouvoir être parsées par un connecteur VTL.
 
@@ -59,7 +73,7 @@ Une fois le fichier exporté, on va utiliser l'engine VTL, qui nous permet de tr
 
 Il est alors enregistré dans les *bindings VTL*, un espace de stockage d'objets VTL dans Java, sous le nom du mode. Par exemple, un dataset venant de Coleman sera enregistré dans les bindings sous le nom "COLEMAN" (pour Lunatic, ce sera "Lunatic", pour le Papier "PAPIER"...). Ce nom sera à utiliser si le concepteur veut apporter des spécifications à ce dataset.
 
-### 1.2.2 - Application des spécifications du concepteur pour un mode
+#### 1.2.2 - Application des spécifications du concepteur pour un mode
 
 Une fois le dataset VTL enregistré, le concepteur peut choisir d'appliquer des spécifications VTL sur ce mode, afin d'apporter des modifications, de corriger des valeurs aberrantes, de créer des variables calculées,...
 
@@ -71,6 +85,6 @@ La documentation sur le langage VTL est disponible plus en détail [ici](https:/
 
 Une fois les spécifications apportées, le Dataset de ce mode de collecte est considéré comme traité, et le traitement passe alors à un autre mode, si d'autres modes sont spécifiés par le concepteur dans le fichier de paramétrage.
 
-## Suite
+## 2 - Suite
 
 Une fois la construction des datasets monomodaux terminée, on peut passer à la [phase suivante](https://github.com/InseeFr/Kraftwerk/wiki/2_Agr%C3%A9gation-des-donn%C3%A9es).
