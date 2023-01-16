@@ -1,4 +1,14 @@
-Cette page d'annexe permet de documenter les différents changements de libellés des variables au cours du processus.
+Cette page documente les différents changements de libellés des variables au cours du processus.
+
+- [1 - Vue globale](#1---vue-globale)
+- [Étapes du processus](#-tapes-du-processus)
+  * [2.1 - Récupération des variables du DDI](#21---r-cup-ration-des-variables-du-ddi)
+  * [2.2 - Récupération des valeurs des variables](#22---r-cup-ration-des-valeurs-des-variables)
+  * [2.3 - Conversion en Objet VTL](#23---conversion-en-objet-vtl)
+  * [2.4 - Transformations monomodales](#24---transformations-monomodales)
+  * [3.1 - Réconciliation des datasets](#31---r-conciliation-des-datasets)
+  * [3.2 - Réconciliation des datasets](#32---r-conciliation-des-datasets)
+  * [4.1 - Export des datasets](#41---export-des-datasets)
 
 ## 1 - Vue globale
 ![Chaine_Variables_Transverse](https://user-images.githubusercontent.com/54886154/167438559-83ccdb74-162e-4ed2-9082-4171438c34b3.png)
